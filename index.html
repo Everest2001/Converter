@@ -36,23 +36,27 @@
             background: var(--bg-primary);
             color: var(--text-primary);
             min-height: 100vh;
+            height: 100vh;
+            overflow-x: hidden;
+            overflow-y: auto;
             padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
         }
 
         .app-container {
             max-width: 500px;
             margin: 0 auto;
-            min-height: 100vh;
             display: flex;
             flex-direction: column;
+            min-height: calc(100vh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
         }
 
         /* Header */
         header {
-            padding: 24px 20px 32px;
+            padding: 16px 20px 20px;
             display: flex;
             align-items: center;
             justify-content: space-between;
+            flex-shrink: 0;
         }
 
         .logo-section {
@@ -62,32 +66,32 @@
         }
 
         .app-icon {
-            width: 56px;
-            height: 56px;
+            width: 48px;
+            height: 48px;
             background: linear-gradient(135deg, #1a2028 0%, #2a3340 100%);
-            border-radius: 14px;
+            border-radius: 12px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 32px;
+            font-size: 28px;
             border: 1px solid var(--border-color);
         }
 
         .app-title {
             display: flex;
             flex-direction: column;
-            gap: 2px;
+            gap: 1px;
         }
 
         .app-title h1 {
-            font-size: 22px;
+            font-size: 20px;
             font-weight: 600;
             letter-spacing: -0.3px;
             text-transform: uppercase;
         }
 
         .app-title p {
-            font-size: 13px;
+            font-size: 12px;
             color: var(--text-secondary);
             font-weight: 400;
             letter-spacing: 0.3px;
@@ -121,7 +125,8 @@
         /* Main Content */
         main {
             flex: 1;
-            padding: 0 20px 32px;
+            padding: 0 20px 20px;
+            overflow-y: auto;
         }
 
         /* Conversion Direction */
@@ -132,15 +137,15 @@
             text-transform: uppercase;
             letter-spacing: 1px;
             text-align: center;
-            margin-bottom: 16px;
+            margin-bottom: 12px;
         }
 
         .direction-card {
             background: var(--bg-card);
             border: 1px solid var(--border-color);
             border-radius: 16px;
-            padding: 24px;
-            margin-bottom: 24px;
+            padding: 20px;
+            margin-bottom: 16px;
             cursor: pointer;
             transition: all 0.3s ease;
         }
@@ -194,8 +199,8 @@
             background: var(--bg-card);
             border: 1px solid var(--border-color);
             border-radius: 12px;
-            padding: 16px 20px;
-            margin-bottom: 32px;
+            padding: 14px 20px;
+            margin-bottom: 20px;
             text-align: center;
             font-family: 'SF Mono', 'Courier New', monospace;
         }
@@ -217,8 +222,8 @@
         .input-card {
             background: var(--bg-card);
             border-radius: 16px;
-            padding: 20px;
-            margin-bottom: 16px;
+            padding: 16px;
+            margin-bottom: 12px;
             position: relative;
         }
 
@@ -276,7 +281,7 @@
         .currency-symbol {
             position: absolute;
             left: 16px;
-            font-size: 32px;
+            font-size: 28px;
             font-weight: 300;
             color: var(--text-tertiary);
             font-family: 'SF Mono', 'Courier New', monospace;
@@ -289,9 +294,9 @@
             background: var(--bg-input);
             border: none;
             border-radius: 10px;
-            padding: 18px 16px;
+            padding: 14px 16px;
             padding-left: 40px;
-            font-size: 32px;
+            font-size: 28px;
             font-weight: 300;
             color: var(--text-primary);
             font-family: 'SF Mono', 'Courier New', monospace;
@@ -320,8 +325,8 @@
 
         .result-badge {
             position: absolute;
-            top: 20px;
-            right: 20px;
+            top: 16px;
+            right: 16px;
             background: var(--accent-green);
             color: var(--bg-primary);
             font-size: 10px;
@@ -336,17 +341,18 @@
         .density-hints {
             font-size: 11px;
             color: var(--text-tertiary);
-            margin-top: 12px;
+            margin-top: 10px;
             line-height: 1.4;
         }
 
         /* Footer */
         footer {
-            padding: 20px;
+            padding: 16px 20px;
             text-align: center;
             font-size: 11px;
             color: var(--text-tertiary);
             border-top: 1px solid var(--border-color);
+            flex-shrink: 0;
         }
 
         /* Offline Indicator */
